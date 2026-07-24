@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delete Account &mdash; LoanScoreAage</title>
+  <style>
+    :root {
+      --brand: #176BF4;
+      --brand-light: #E8F1FE;
+      --text: #1a1a2e;
+      --text-secondary: #555;
+      --bg: #f8f9fb;
+      --card-bg: #ffffff;
+      --border: #e5e7eb;
+      --radius: 12px;
+      --shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .header {
+      background: linear-gradient(135deg, var(--brand) 0%, #0f5bcf 100%);
+      color: #fff;
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+    .header h1 {
+      font-size: clamp(24px, 4vw, 34px);
+      font-weight: 700;
+      letter-spacing: -.02em;
+      margin-bottom: 8px;
+    }
+    .header .badge {
+      display: inline-block;
+      background: rgba(255,255,255,.18);
+      border: 1px solid rgba(255,255,255,.25);
+      border-radius: 999px;
+      padding: 4px 16px;
+      font-size: 13px;
+      letter-spacing: .04em;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    @media (min-width: 768px) {
+      .container { padding: 40px 32px 80px; }
+    }
+
+    .section {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 28px 24px;
+      margin-bottom: 20px;
+    }
+    @media (min-width: 768px) {
+      .section { padding: 32px 36px; }
+    }
+
+    .section h2 {
+      font-size: clamp(17px, 2.2vw, 20px);
+      font-weight: 700;
+      color: var(--brand);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .section h2::before {
+      content: '';
+      display: inline-block;
+      width: 4px;
+      height: 22px;
+      background: var(--brand);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .section h3 {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      margin: 20px 0 8px;
+    }
+    .section h3:first-of-type { margin-top: 0; }
+
+    .section p  { color: var(--text-secondary); margin-bottom: 12px; font-size: 14.5px; }
+    .section p:last-child { margin-bottom: 0; }
+
+    .section ul, .section ol {
+      padding-left: 20px;
+      margin-bottom: 12px;
+      color: var(--text-secondary);
+      font-size: 14.5px;
+    }
+    .section li { margin-bottom: 6px; }
+    .section li strong { color: var(--text); }
+
+    /* ── Steps ── */
+    .steps {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      counter-reset: step;
+      padding: 0 !important;
+      list-style: none;
+    }
+    .step {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      counter-increment: step;
+    }
+    .step-num {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--brand);
+      color: #fff;
+      font-weight: 700;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .step-body {
+      flex: 1;
+      background: var(--brand-light);
+      border-radius: 10px;
+      padding: 16px 20px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+    .step-body strong {
+      display: block;
+      color: var(--brand);
+      font-size: 15px;
+      margin-bottom: 4px;
+    }
+
+    /* ── Highlight ── */
+    .highlight {
+      background: var(--brand-light);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin: 16px 0;
+      font-size: 14px;
+      color: #1e3a5f;
+      border-left: 3px solid var(--brand);
+    }
+    .highlight strong { color: var(--brand); }
+
+    .footer {
+      text-align: center;
+      padding: 24px 20px;
+      color: #999;
+      font-size: 13px;
+      border-top: 1px solid var(--border);
+      margin-top: 8px;
+    }
+    .footer a { color: var(--brand); text-decoration: none; }
+    .footer a:hover { text-decoration: underline; }
+
+    a { color: var(--brand); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <h1>Delete Your Account &amp; Data</h1>
+  <p style="margin-top:6px;opacity:.85;">LoanScoreAage &mdash; How to permanently remove your information</p>
+</header>
+
+<div class="container">
+
+  <div class="section">
+    <h2>Overview</h2>
+    <p>You can delete your LoanScoreAage account and all associated data directly from within the Application. The process is fully self-service and takes only a few seconds. Once confirmed, the deletion is <strong>irreversible</strong> — all locally stored data and server-side records associated with your account will be permanently removed.</p>
+    <div class="highlight">⚠️ <strong>This action cannot be undone.</strong> All your credit reports, identity documents, device data, and profile information will be permanently deleted.</div>
+  </div>
+
+  <div class="section">
+    <h2>Step-by-Step Instructions</h2>
+    <p>Follow these steps while logged into the Application:</p>
+
+    <div class="steps">
+      <div class="step">
+        <span class="step-num">1</span>
+        <div class="step-body">
+          <strong>Tap the Profile tab</strong>
+          At the bottom of the main screen, tap the <strong>Profile</strong> tab to open your profile page.
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">2</span>
+        <div class="step-body">
+          <strong>Open Settings</strong>
+          On your profile page, locate and tap <strong>Settings</strong> to enter the settings screen.
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">3</span>
+        <div class="step-body">
+          <strong>Tap Delete Account</strong>
+          Scroll to the bottom of the Settings screen and tap the <strong>Delete Account</strong> button.
+        </div>
+      </div>
+      <div class="step">
+        <span class="step-num">4</span>
+        <div class="step-body">
+          <strong>Confirm deletion</strong>
+          A confirmation dialog will appear. Tap <strong>Yes</strong> to confirm that you want to permanently delete your account and all associated data.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>What Gets Deleted</h2>
+    <p>When you confirm account deletion, the following items are permanently removed:</p>
+    <ul>
+      <li><strong>Account information</strong> &mdash; Phone number, authentication token, and login credentials.</li>
+      <li><strong>Identity documents</strong> &mdash; Uploaded images of Aadhaar card, PAN card, or other identity documents.</li>
+      <li><strong>Credit reports and scores</strong> &mdash; All generated credit assessments and report history.</li>
+      <li><strong>Device information</strong> &mdash; Hardware specs, installed app list, location data, and other device-level data previously uploaded to the Service Provider's servers.</li>
+      <li><strong>Contact references</strong> &mdash; Contacts you provided as social references during credit assessment.</li>
+      <li><strong>Repayment reminders</strong> &mdash; All loan repayment reminders you created.</li>
+      <li><strong>App preferences and settings</strong> &mdash; All locally stored preferences, cached data, and configuration.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>What May Be Retained</h2>
+    <p>In limited circumstances, some data may persist after deletion:</p>
+    <ul>
+      <li><strong>Aggregated and anonymized data</strong> &mdash; Data that has been fully anonymized and no longer identifies you may be retained for analytics and service improvement purposes.</li>
+      <li><strong>Third-party service data</strong> &mdash; Data held by third-party services (Google Play Services, Firebase, Adjust) is subject to their respective data retention policies. Refer to their privacy policies for details.</li>
+      <li><strong>Legal compliance</strong> &mdash; The Service Provider may retain minimal records if required to do so by applicable law or to comply with a legal obligation.</li>
+    </ul>
+  </div>
+
+</div>
+
+<footer class="footer">
+  &copy; 2026 LoanScoreAage
+</footer>
+
+</body>
+</html>
