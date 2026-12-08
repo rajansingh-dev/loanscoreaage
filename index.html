@@ -4,17 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="refresh" content="3;url=https://play.google.com/store/apps/details?id=com.rajansingh.lsaandr">
-  <title>LoanScoreAage</title>
+  <title>LoanCreditAage</title>
   <style>
     :root {
-      --brand: #176BF4;
-      --brand-light: #E8F1FE;
-      --text: #1a1a2e;
+      --brand: #2B4DCF;
+      --brand-dark: #2342BE;
+      --brand-light: #EEF2FF;
+      --text: #1D2230;
       --text-secondary: #555;
-      --bg: #f8f9fb;
+      --bg: #F5F7FC;
       --card-bg: #ffffff;
-      --border: #e5e7eb;
-      --radius: 12px;
+      --border: #E7EAF3;
+      --radius: 20px;
       --shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
     }
 
@@ -32,16 +33,31 @@
     }
 
     .header {
-      background: linear-gradient(135deg, var(--brand) 0%, #0f5bcf 100%);
+      background: linear-gradient(135deg, var(--brand) 0%, var(--brand-dark) 100%);
       color: #fff;
       padding: 56px 24px 48px;
       text-align: center;
     }
+    .header .badge {
+      display: inline-block;
+      background: rgba(255,255,255,.18);
+      border: 1px solid rgba(255,255,255,.25);
+      border-radius: 999px;
+      padding: 5px 16px;
+      font-size: 12px;
+      letter-spacing: .03em;
+      margin-bottom: 14px;
+    }
     .header h1 {
       font-size: clamp(26px, 4vw, 36px);
-      font-weight: 700;
+      font-weight: 800;
       letter-spacing: -.02em;
       margin-bottom: 8px;
+    }
+    .header p {
+      margin-top: 6px;
+      opacity: .85;
+      font-size: 14px;
     }
 
     .main {
@@ -83,6 +99,7 @@
       font-size: 14.5px;
       margin-bottom: 20px;
     }
+    .card p:last-of-type { margin-bottom: 22px; }
 
     .btn {
       display: inline-block;
@@ -95,35 +112,46 @@
       text-decoration: none;
       transition: background .2s;
     }
-    .btn:hover { background: #0f5bcf; }
+    .btn:hover { background: var(--brand-dark); }
 
     .footer {
       text-align: center;
       padding: 24px 20px;
-      color: #999;
-      font-size: 13px;
+      color: #9AA0AE;
+      font-size: 12px;
       border-top: 1px solid var(--border);
     }
+    .footer a {
+      color: var(--brand);
+      text-decoration: none;
+    }
+    .footer a:hover { text-decoration: underline; }
+    .footer .sep { margin: 0 8px; opacity: .5; }
   </style>
 </head>
 <body>
 
 <header class="header">
-  <h1>LoanScoreAage</h1>
-  <p style="margin-top:6px;opacity:.85;">Redirecting to Google Play&hellip;</p>
+  <div class="badge">LoanCreditAage</div>
+  <h1>LoanCreditAage</h1>
+  <p>Redirecting to Google Play&hellip;</p>
 </header>
 
 <div class="main">
   <div class="card">
     <div class="spinner"></div>
     <p>You will be redirected to the Google Play Store in a moment.</p>
-    <p style="font-size:13px;color:#999;">If nothing happens, tap the button below.</p>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.rajansingh.lsaandr" target="_blank">Open in Google Play</a>
+    <p style="font-size:13px;color:#9AA0AE;">If nothing happens, tap the button below.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.rajansingh.lsaandr" target="_blank" rel="noopener noreferrer">Open in Google Play</a>
   </div>
 </div>
 
 <footer class="footer">
-  &copy; 2026 LoanScoreAage
+  &copy; 2026 LoanCreditAage
+  <span class="sep">&middot;</span>
+  <a href="privacy.html">Privacy Policy</a>
+  <span class="sep">&middot;</span>
+  <a href="deleteaccount.html">Delete Account</a>
 </footer>
 
 </body>
